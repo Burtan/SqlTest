@@ -1,6 +1,6 @@
 plugins {
     //trick: for the same plugin versions in all submodules
-    id("com.android.application").version("7.4.2").apply(false)
+    id("com.android.application").version("9.5.3").apply(false)
     id("com.android.library").version("7.4.2").apply(false)
     kotlin("android").version("1.8.10").apply(false)
     kotlin("multiplatform").version("1.8.10").apply(false)
